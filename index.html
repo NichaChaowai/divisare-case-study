@@ -3,12 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Divisare Case Study</title>
+  <title>Divisare | Homepage Case Study</title>
+  <link rel="stylesheet" href="components/styles.css?v=3">
+  <link rel="stylesheet" href="homepage.css?v=1">
 </head>
-<body>
-  <main>
-    <h1>Divisare Case Study</h1>
-    <p><a href="components/index.html">View the web component library</a></p>
+<body class="home-page">
+  <!-- Educational homepage study. Original markup and layout based on https://divisare.com/.
+       Photographs remain hosted by Divisare and belong to the credited photographers.
+       Reuses the component library classes for the header, cards, captions, headings and footer. -->
+  <header class="site-header home-header">
+    <h1 class="wordmark">DIVISARE</h1>
+    <ul class="site-nav" aria-label="Primary navigation labels">
+      <li>Projects</li>
+      <li>Designers</li>
+      <li>Photographers</li>
+    </ul>
+    <div class="header-symbols" aria-hidden="true"><span class="search-symbol"></span><span class="menu-symbol">☰</span></div>
+  </header>
+  <main class="home-content">
+    <section class="home-collection" aria-label="Featured project">
+      <figure class="project-card">
+        <img src="https://images.divisare.com//images/f_auto,q_auto,w_1000/v1796398751/9439aa64-f410-4410-8304-22c00f3d63fb/caceres-tous-pau-marchant-solen-studios-house-kala.jpg" alt="Cáceres + Tous, Pau Marchant, Solen Studios · HOUSE KALA" fetchpriority="high" width="1000" height="1000">
+        <figcaption class="project-caption">
+          <p class="project-meta">Cáceres + Tous <span>HOUSE KALA. Lombok, Indonesia</span></p>
+          <p class="project-meta">Photos by Pau Marchant, Solen Studios</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="home-collection" aria-label="Plaster">
+      <div class="collection-heading"><h2>Plaster</h2><span class="see-more">See more</span></div>
+      <figure class="project-card">
+        <img src="https://images.divisare.com//images/f_auto,q_auto,w_1000/v1796398801/0f63010d-8694-43a0-859d-c867b6c5ad1d/caceres-tous-pau-marchant-solen-studios-house-kala.jpg" alt="Cáceres + Tous, Pau Marchant, Solen Studios · HOUSE KALA" loading="lazy" width="1000" height="1000">
+        <figcaption class="project-caption">
+          <p class="project-meta">Cáceres + Tous <span>HOUSE KALA. Lombok, Indonesia</span></p>
+          <p class="project-meta">Photos by Pau Marchant, Solen Studios</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="home-collection" aria-label="Fireplaces">
+      <div class="collection-heading"><h2>Fireplaces</h2><span class="see-more">See more</span></div>
+      <figure class="project-card">
+        <img src="https://images.divisare.com//images/f_auto,q_auto,w_1000/v1796313281/85c60266-389b-4e92-89aa-e6e387096c8a/ramada-estudio-negrosobreazul-david-zarzoso-renovation-of-a-century-old-house-in-xirivella.jpg" alt="Ramada Estudio, Negrosobreazul, David Zarzoso  · Renovation of a century-old house in Xirivella" loading="lazy" width="1000" height="1000">
+        <figcaption class="project-caption">
+          <p class="project-meta">Ramada Estudio, Negrosobreazul <span>Renovation of a century-old house in Xirivella. Valencia, Spain</span></p>
+          <p class="project-meta">Photos by David Zarzoso</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="home-collection" aria-label="Yellow">
+      <div class="collection-heading"><h2>Yellow</h2><span class="see-more">See more</span></div>
+      <figure class="project-card">
+        <img src="https://images.divisare.com//images/f_auto,q_auto,w_1000/v1796399207/591ec4bd-c8d0-4425-a81f-d6aa1d716524/arp-studio-ana-skobe-libertas-cultural-center.jpg" alt="ARP studio, Ana Skobe · Libertas cultural center" loading="lazy" width="1000" height="1000">
+        <figcaption class="project-caption">
+          <p class="project-meta">ARP studio <span>Libertas cultural center. Koper, Slovenia</span></p>
+          <p class="project-meta">Photos by Ana Skobe</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="home-collection" aria-label="Red">
+      <div class="collection-heading"><h2>Red</h2><span class="see-more">See more</span></div>
+      <figure class="project-card">
+        <img src="https://images.divisare.com//images/f_auto,q_auto,w_1000/v1796396705/b39b6950-47aa-4131-a1c7-c94578650da6/inside-outside-buro-van-stigt-peter-tijhuis-angelina-nikolayeva-gashouder.jpg" alt="Inside Outside, Buro van Stigt, Peter Tijhuis, Angelina Nikolayeva · GASHOUDER" loading="lazy" width="1000" height="1000">
+        <figcaption class="project-caption">
+          <p class="project-meta">Inside Outside, Buro van Stigt <span>GASHOUDER. Amsterdam, Netherlands</span></p>
+          <p class="project-meta">Photos by Peter Tijhuis, Angelina Nikolayeva</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="home-collection" aria-label="Toilets">
+      <div class="collection-heading"><h2>Toilets</h2><span class="see-more">See more</span></div>
+      <figure class="project-card">
+        <img src="https://images.divisare.com//images/f_auto,q_auto,w_1000/v1796310480/31685794-d0f4-48c9-8e9a-1a31fc169112/roland-baldi-architects-oskar-da-riz-civil-protection-centre.jpg" alt="Roland Baldi architects, Oskar Da Riz · CIVIL PROTECTION CENTRE" loading="lazy" width="1000" height="1000">
+        <figcaption class="project-caption">
+          <p class="project-meta">Roland Baldi architects <span>CIVIL PROTECTION CENTRE. Eyrs/Oris, Italy</span></p>
+          <p class="project-meta">Photos by Oskar Da Riz</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="home-collection" aria-label="Il Cerchio - Homage to Bruno Munari">
+      <div class="collection-heading"><h2>Il Cerchio - Homage to Bruno Munari</h2><span class="see-more">See more</span></div>
+      <figure class="project-card">
+        <img src="https://images.divisare.com//images/f_auto,q_auto,w_1000/v1796400028/b191d36f-f89e-4669-aa6a-30e952f8e6cb/inside-outside-buro-van-stigt-peter-tijhuis-angelina-nikolayeva-gashouder.jpg" alt="Inside Outside, Buro van Stigt, Peter Tijhuis, Angelina Nikolayeva · GASHOUDER" loading="lazy" width="1000" height="1000">
+        <figcaption class="project-caption">
+          <p class="project-meta">Inside Outside, Buro van Stigt <span>GASHOUDER. Amsterdam, Netherlands</span></p>
+          <p class="project-meta">Photos by Peter Tijhuis, Angelina Nikolayeva</p>
+        </figcaption>
+      </figure>
+    </section>
   </main>
+  <footer class="site-footer home-footer">
+    <div>
+      <h2>About Divisare</h2>
+      <p>An atlas of contemporary architecture, organized through projects and photographs.</p>
+      <p>A slower, more attentive way to experience architecture.</p>
+    </div>
+    <div>
+      <h2>Submit your work</h2>
+      <p>Architecture projects and photographic essays.</p>
+    </div>
+    <div>
+      <h2>Journal</h2>
+      <p>A selection of architecture from the Divisare archive.</p>
+    </div>
+    <p class="footer-bottom">Divisare · Atlas of Architecture</p>
+  </footer>
 </body>
 </html>
