@@ -4,15 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Web Component Library | Divisare Case Study</title>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="../reset.css?v=final">
+  <link rel="stylesheet" href="styles.css?v=final">
 </head>
 <body>
-  <main class="library">
+  <main class="component-library">
     <h1>Divisare Web Component Library</h1>
     <p>A study of the typography, navigation, and project details on Divisare.</p>
 
     <nav aria-label="Component examples">
-      <ul class="component-links">
+      <ul class="component-library__nav">
         <li><a href="#atoms">Atoms</a></li>
         <li><a href="#molecules">Molecules</a></li>
         <li><a href="#organisms">Organisms</a></li>
@@ -20,27 +21,27 @@
     </nav>
 
     <!-- Wordmark and navigation labels reference https://divisare.com/. -->
-    <section id="atoms" class="library-section">
+    <section id="atoms" class="component-library__section">
       <h2>Atoms</h2>
       <h3>Wordmark</h3>
-      <span class="wordmark">divisare</span>
+      <span class="wordmark">DIVISARE</span>
       <h3>Navigation text</h3>
-      <span class="nav-link">Projects</span>
+      <span class="site-header__label">Projects</span>
       <h3>Project title</h3>
-      <p class="project-title">Camden residence</p>
+      <p class="project-caption__title">Camden residence</p>
       <h3>Collection heading</h3>
       <p class="collection-heading">Selected projects</p>
     </section>
 
-    <section id="molecules" class="library-section">
+    <section id="molecules" class="component-library__section">
       <h2>Molecules</h2>
       <h3>Project caption</h3>
       <!-- Project names and photography credits are from the Divisare Camden residence project page. -->
       <div class="project-caption">
-        <p class="project-meta">EBBA ARCHITECTS</p>
-        <p class="project-title">Camden residence</p>
-        <p class="project-meta">London, United Kingdom</p>
-        <p class="project-meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
+        <p class="project-caption__meta">EBBA ARCHITECTS</p>
+        <p class="project-caption__title">Camden residence</p>
+        <p class="project-caption__meta">London, United Kingdom</p>
+        <p class="project-caption__meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
       </div>
       <h3>Project facts</h3>
       <dl class="project-facts">
@@ -60,66 +61,69 @@
       <h3>Project image card</h3>
       <!-- Images remain hosted by Divisare. Photo rights belong to the credited photographers.
            Source: https://divisare.com/projects/508130-ebba-architects-stale-eriksen-rikard-svalastoga-kahn-camden-residence -->
-      <div class="single-card">
+      <div class="component-library__card-example">
         <figure class="project-card">
-          <img src="https://images.divisare.com//images/f_auto,q_auto,w_800/v1721816298/eb8f8a79-e391-42d4-bb61-98c8b09244ea/ebba-architects-stale-eriksen-rikard-svalastoga-kahn-camden-residence.jpg" alt="Camden residence, photograph 1" loading="lazy">
+          <img class="project-card__image" src="https://images.divisare.com//images/f_auto,q_auto,w_800/v1721816298/eb8f8a79-e391-42d4-bb61-98c8b09244ea/ebba-architects-stale-eriksen-rikard-svalastoga-kahn-camden-residence.jpg" alt="Camden residence, photograph 1" loading="lazy">
           <figcaption class="project-caption">
-            <p class="project-meta">EBBA ARCHITECTS</p>
-            <p class="project-title">Camden residence</p>
-            <p class="project-meta">London, United Kingdom</p>
-            <p class="project-meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
+            <p class="project-caption__meta">EBBA ARCHITECTS</p>
+            <p class="project-caption__title">Camden residence</p>
+            <p class="project-caption__meta">London, United Kingdom</p>
+            <p class="project-caption__meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
           </figcaption>
         </figure>
       </div>
     </section>
 
-    <section id="organisms" class="library-section">
+    <section id="organisms" class="component-library__section">
       <h2>Organisms</h2>
       <h3>Site header</h3>
       <header class="site-header">
-        <span class="wordmark">divisare</span>
-        <div>
-          <ul class="site-nav">
-            <li><span class="nav-link">Projects</span></li>
-            <li><span class="nav-link">Search projects</span></li>
-          </ul>
+        <span class="wordmark">DIVISARE</span>
+        <ul class="site-header__nav">
+          <li>Projects</li>
+          <li>Designers</li>
+          <li>Photographers</li>
+        </ul>
+        <div class="site-header__symbols" aria-hidden="true">
+          <span class="site-header__search-icon"></span>
+          <span class="site-header__menu-icon">☰</span>
         </div>
       </header>
       <h3>Project introduction</h3>
       <!-- Original summary based on the Camden residence project on Divisare. -->
       <article class="project-intro">
-        <p class="project-meta">EBBA ARCHITECTS</p>
-        <h4 class="project-title">Camden residence</h4>
-        <p class="project-meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
-        <p class="project-summary">A renovation of a terraced house in London. A double-height extension connects the living spaces and brings more daylight into the home.</p>
+        <p class="project-intro__meta">EBBA ARCHITECTS</p>
+        <h4 class="project-intro__title">Camden residence</h4>
+        <p class="project-intro__meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
+        <p class="project-intro__summary">A renovation of a terraced house in London. A double-height extension connects the living spaces and brings more daylight into the home.</p>
       </article>
       <h3>Project image grid</h3>
       <div class="project-grid">
         <figure class="project-card">
-          <img src="https://images.divisare.com//images/f_auto,q_auto,w_800/v1721816298/eb8f8a79-e391-42d4-bb61-98c8b09244ea/ebba-architects-stale-eriksen-rikard-svalastoga-kahn-camden-residence.jpg" alt="Camden residence, photograph 1" loading="lazy">
+          <img class="project-card__image" src="https://images.divisare.com//images/f_auto,q_auto,w_800/v1721816298/eb8f8a79-e391-42d4-bb61-98c8b09244ea/ebba-architects-stale-eriksen-rikard-svalastoga-kahn-camden-residence.jpg" alt="Camden residence, photograph 1" loading="lazy">
           <figcaption class="project-caption">
-            <p class="project-meta">EBBA ARCHITECTS</p>
-            <p class="project-title">Camden residence</p>
-            <p class="project-meta">London, United Kingdom</p>
-            <p class="project-meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
+            <p class="project-caption__meta">EBBA ARCHITECTS</p>
+            <p class="project-caption__title">Camden residence</p>
+            <p class="project-caption__meta">London, United Kingdom</p>
+            <p class="project-caption__meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
           </figcaption>
         </figure>
         <figure class="project-card">
-          <img src="https://images.divisare.com//images/f_auto,q_auto,w_800/v1721816298/b475d874-6831-4bad-bc3a-38f47ca98de7/ebba-architects-stale-eriksen-rikard-svalastoga-kahn-camden-residence.jpg" alt="Camden residence, photograph 2" loading="lazy">
+          <img class="project-card__image" src="https://images.divisare.com//images/f_auto,q_auto,w_800/v1721816298/b475d874-6831-4bad-bc3a-38f47ca98de7/ebba-architects-stale-eriksen-rikard-svalastoga-kahn-camden-residence.jpg" alt="Camden residence, photograph 2" loading="lazy">
           <figcaption class="project-caption">
-            <p class="project-meta">EBBA ARCHITECTS</p>
-            <p class="project-title">Camden residence</p>
-            <p class="project-meta">London, United Kingdom</p>
-            <p class="project-meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
+            <p class="project-caption__meta">EBBA ARCHITECTS</p>
+            <p class="project-caption__title">Camden residence</p>
+            <p class="project-caption__meta">London, United Kingdom</p>
+            <p class="project-caption__meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
           </figcaption>
         </figure>
         <figure class="project-card">
-          <img src="https://images.divisare.com//images/f_auto,q_auto,w_800/v1721816355/1983e287-bad4-4e31-b1c3-05234d5e461d/ebba-architects-stale-eriksen-rikard-svalastoga-kahn-camden-residence.jpg" alt="Camden residence, photograph 3" loading="lazy">
+          <img class="project-card__image" src="https://images.divisare.com//images/f_auto,q_auto,w_800/v1721816355/1983e287-bad4-4e31-b1c3-05234d5e461d/ebba-architects-stale-eriksen-rikard-svalastoga-kahn-camden-residence.jpg" alt="Camden residence, photograph 3" loading="lazy">
           <figcaption class="project-caption">
-            <p class="project-meta">EBBA ARCHITECTS</p>
-            <p class="project-title">Camden residence</p>
-            <p class="project-meta">London, United Kingdom</p>
-            <p class="project-meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
+            <p class="project-caption__meta">EBBA ARCHITECTS</p>
+            <p class="project-caption__title">Camden residence</p>
+            <p class="project-caption__meta">London, United Kingdom</p>
+            <p class="project-caption__meta">Photos by Ståle Eriksen and Rikard Svalastoga Kahn</p>
           </figcaption>
         </figure>
       </div>
@@ -127,18 +131,18 @@
       <!-- Simplified footer based on the content groups on https://divisare.com/. -->
       <footer class="site-footer">
         <div>
-          <h4>About Divisare</h4>
+          <h4 class="site-footer__title">About Divisare</h4>
           <p>An atlas of contemporary architecture, organized through projects and photographs.</p>
         </div>
         <div>
-          <h4>Submit your work</h4>
+          <h4 class="site-footer__title">Submit your work</h4>
           <p>Architecture projects and photographic essays.</p>
         </div>
         <div>
-          <h4>Journal</h4>
+          <h4 class="site-footer__title">Journal</h4>
           <p>A selection of architecture from the Divisare archive.</p>
         </div>
-        <p class="footer-bottom">Divisare · Atlas of Architecture</p>
+        <p class="site-footer__bottom">Divisare · Atlas of Architecture</p>
       </footer>
     </section>
   </main>
