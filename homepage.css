@@ -1,155 +1,17 @@
-/* Homepage layout reusing components/styles.css.
-   Visual reference: https://divisare.com/ (December 2026).
-   CSS written for this educational case study. */
-.home-page {
-  max-width: 60rem;
+/* Homepage container */
+.homepage {
+  max-width: 62rem;
   margin: 0 auto;
   padding: 0 1rem;
 }
 
-.home-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  padding: 1.5rem 0 2rem;
-  border-top: 0;
-  border-bottom: 1px solid #ccc;
-}
-
-.home-header .wordmark {
-  margin: 0;
-  font-size: 1.4rem;
-  font-weight: 400;
-  letter-spacing: -0.04em;
-}
-
-.home-header .site-nav {
-  flex: 1;
-  justify-content: space-evenly;
-  color: #666;
-  font-size: 0.75rem;
-  text-transform: uppercase;
-}
-
-.header-symbols {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  color: #666;
-}
-
-.search-symbol {
-  position: relative;
-  display: block;
-  width: 0.9rem;
-  height: 0.9rem;
-  border: 2px solid currentColor;
-  border-radius: 50%;
-}
-
-.search-symbol::after {
-  position: absolute;
-  content: "";
-  width: 0.45rem;
-  height: 2px;
-  background: currentColor;
-  right: -0.35rem;
-  bottom: -0.15rem;
-  transform: rotate(45deg);
-}
-
-.menu-symbol {
-  font-size: 1.5rem;
-  line-height: 1;
-}
-
-.home-collection {
+/* Homepage collection spacing */
+.homepage__collection {
   margin-bottom: 4rem;
 }
 
-.home-page .project-card img {
-  aspect-ratio: 1;
-  object-fit: cover;
-}
-
-.home-page .project-caption {
-  padding: 1.25rem 0 0;
-}
-
-.home-page .project-meta {
-  margin: 0;
-  font-size: 0.75rem;
-  line-height: 1.5;
-  text-transform: uppercase;
-}
-
-.home-page .collection-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-  margin: 0;
-  padding: 0 0 1.5rem;
-  border: 0;
-  font-weight: 400;
-  letter-spacing: 0;
-}
-
-.collection-heading h2 {
-  margin: 0;
-  font-size: 1.15rem;
-  font-weight: 400;
-}
-
-.see-more {
-  flex-shrink: 0;
-  color: #555;
-  font-size: 0.65rem;
-  text-decoration: underline;
-}
-
-.home-footer {
-  border-color: #ccc;
-  color: #555;
-  margin-top: 1rem;
-  padding-block: 2rem;
-}
-
-.home-footer h2 {
-  margin: 0 0 0.75rem;
-  font-size: 0.875rem;
-  font-weight: 400;
-  text-transform: uppercase;
-}
-
-.home-footer p + p {
-  margin-top: 0.75rem;
-}
-
 @media (max-width: 42rem) {
-  .home-header {
-    flex-direction: row;
-    flex-wrap: wrap;
-    padding-block: 1rem;
-  }
-
-  .home-header .site-nav {
-    order: 3;
-    flex-basis: 100%;
-    justify-content: space-between;
-    gap: 0.5rem;
-  }
-
-  .header-symbols {
-    gap: 1.5rem;
-  }
-
-  .home-collection {
+  .homepage__collection {
     margin-bottom: 2.5rem;
-  }
-
-  .collection-heading h2 {
-    font-size: 1rem;
   }
 }
